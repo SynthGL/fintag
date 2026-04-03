@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Model weights (too large for git)
+models/
+
+# Training data
+data/
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# Demo app
+demo/node_modules/
+demo/.next/
+demo/.vercel/
+demo/.env*
+demo/tsconfig.tsbuildinfo
+demo/next-env.d.ts
+demo/logs/
